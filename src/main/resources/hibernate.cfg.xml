@@ -10,7 +10,7 @@
         </property>
 
         <property name="hibernate.connection.url">
-            jdbc:mysql://localhost:3306/todo
+            jdbc:mysql://mysql.host:3306/todo
         </property>
 
         <property name="hibernate.connection.username">
